@@ -31,15 +31,15 @@ Tuesdays 10:00–12:00, Thursdays 10:00–11:00, C.L.Liu 炯朗 B1. Lecture slid
 <tr><td>10/22 (Thu)</td><td>SVM</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L7-SVM.pdf">L7</a></td><td></td></tr>
 <tr><td rowspan="2">8</td><td>10/27 (Tue)</td><td>Neural networks</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L8-Neural-Networks.pdf">L8</a></td><td></td></tr>
 <tr><td>10/29 (Thu)</td><td>TA Lecture: Introduction to PyTorch</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/TA-PyTorch.pdf">TA Lecture</a></td><td>HW2 due<br><a href="{{ '/assignments/HW3/' | relative_url }}">HW3</a> release</td></tr>
-<tr><td rowspan="2">9</td><td>11/03 (Tue)</td><td>Deep learning</td><td></td><td>Project proposal presentations due</td></tr>
-<tr><td>11/05 (Thu)</td><td>Deep learning</td><td></td><td>HW3 pre-registration due</td></tr>
+<tr><td rowspan="2">9</td><td>11/03 (Tue)</td><td>Deep learning</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L9-Deep-Neural-Networks.pdf">L9</a></td><td>Project proposal presentations due</td></tr>
+<tr><td>11/05 (Thu)</td><td>Deep learning</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L9-Deep-Neural-Networks.pdf">L9</a></td><td>HW3 pre-registration due</td></tr>
 <tr class="exam"><td rowspan="2">10</td><td>11/10 (Tue)</td><td>Midterm 2</td><td></td><td></td></tr>
-<tr><td>11/12 (Thu)</td><td>Deep learning</td><td></td><td></td></tr>
-<tr><td rowspan="2">11</td><td>11/17 (Tue)</td><td>Convolutional neural networks</td><td></td><td></td></tr>
-<tr><td>11/19 (Thu)</td><td>Recurrent neural networks</td><td></td><td>HW3 due<br>TA Lecture: How to Read a Research Paper (online video)</td></tr>
-<tr><td rowspan="2">12</td><td>11/24 (Tue)</td><td>Recurrent neural networks, Transformer</td><td></td><td></td></tr>
-<tr><td>11/26 (Thu)</td><td>Transformer</td><td></td><td></td></tr>
-<tr><td rowspan="2">13</td><td>12/01 (Tue)</td><td>Large language models</td><td></td><td><a href="{{ '/assignments/HW4/' | relative_url }}">HW4</a> release</td></tr>
+<tr><td>11/12 (Thu)</td><td>Deep learning</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L9-Deep-Neural-Networks.pdf">L9</a></td><td></td></tr>
+<tr><td rowspan="2">11</td><td>11/17 (Tue)</td><td>Convolutional neural networks</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L10-Convolutional-Neural-Network.pdf">L10</a></td><td></td></tr>
+<tr><td>11/19 (Thu)</td><td>Convolutional neural networks</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L10-Convolutional-Neural-Network.pdf">L10</a></td><td>HW3 due<br>TA Lecture: How to Read a Research Paper (online video)</td></tr>
+<tr><td rowspan="2">12</td><td>11/24 (Tue)</td><td>Recurrent neural networks, Transformer</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L11-Representation-Learning-and-Generative-Models.pdf">L11</a>, <a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L12-Recurrent-Neural-Networks-and-Transformer.pdf">L12</a></td><td></td></tr>
+<tr><td>11/26 (Thu)</td><td>Recurrent neural networks, Transformer</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L11-Representation-Learning-and-Generative-Models.pdf">L11</a>, <a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L12-Recurrent-Neural-Networks-and-Transformer.pdf">L12</a></td><td></td></tr>
+<tr><td rowspan="2">13</td><td>12/01 (Tue)</td><td>Recurrent neural networks, Transformer</td><td><a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L11-Representation-Learning-and-Generative-Models.pdf">L11</a>, <a href="https://github.com/nthu-cs-hmilab/I2ML-2026/releases/download/slides/L12-Recurrent-Neural-Networks-and-Transformer.pdf">L12</a></td><td><a href="{{ '/assignments/HW4/' | relative_url }}">HW4</a> release</td></tr>
 <tr><td>12/03 (Thu)</td><td>Generative models</td><td></td><td></td></tr>
 <tr><td rowspan="2">14</td><td>12/08 (Tue)</td><td>Generative models, Reinforcement learning</td><td></td><td></td></tr>
 <tr><td>12/10 (Thu)</td><td>Reinforcement learning, Trustworthy AI</td><td></td><td></td></tr>
