@@ -192,3 +192,13 @@ mark {
   color: inherit;
   padding: 0;
 }
+
+// HW4 handout: question body indented under its "4.1 (5%) ..." line, as in the PDF
+.main-content .q-body {
+  margin-left: 2em;
+}
+
+// Long inline code that must wrap (overrides the nowrap rule above)
+.main-content code.wrap {
+  white-space: normal;
+}

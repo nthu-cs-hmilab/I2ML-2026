@@ -37,15 +37,15 @@ Tuesdays 10:00–12:00, Thursdays 10:00–11:00, C.L.Liu 炯朗 B1. Lecture slid
 <tr><td>11/12 (Thu)</td><td>Deep learning</td><td></td><td></td></tr>
 <tr><td rowspan="2">11</td><td>11/17 (Tue)</td><td>Convolutional neural networks</td><td></td><td></td></tr>
 <tr><td>11/19 (Thu)</td><td>Recurrent neural networks</td><td></td><td>HW3 due<br>TA Lecture: How to Read a Research Paper (online video)</td></tr>
-<tr><td rowspan="2">12</td><td>11/24 (Tue)</td><td>Recurrent neural networks, Transformer</td><td></td><td><a href="{{ '/assignments/HW4/' | relative_url }}">HW4</a> release</td></tr>
-<tr><td>11/26 (Thu)</td><td>Transformer</td><td></td><td>HW3 demo</td></tr>
-<tr><td rowspan="2">13</td><td>12/01 (Tue)</td><td>Large language models</td><td></td><td></td></tr>
+<tr><td rowspan="2">12</td><td>11/24 (Tue)</td><td>Recurrent neural networks, Transformer</td><td></td><td></td></tr>
+<tr><td>11/26 (Thu)</td><td>Transformer</td><td></td><td></td></tr>
+<tr><td rowspan="2">13</td><td>12/01 (Tue)</td><td>Large language models</td><td></td><td><a href="{{ '/assignments/HW4/' | relative_url }}">HW4</a> release</td></tr>
 <tr><td>12/03 (Thu)</td><td>Generative models</td><td></td><td></td></tr>
 <tr><td rowspan="2">14</td><td>12/08 (Tue)</td><td>Generative models, Reinforcement learning</td><td></td><td></td></tr>
 <tr><td>12/10 (Thu)</td><td>Reinforcement learning, Trustworthy AI</td><td></td><td></td></tr>
-<tr class="exam"><td rowspan="2">15</td><td>12/15 (Tue)</td><td>Final Exam</td><td></td><td>HW4 due</td></tr>
-<tr class="project"><td>12/17 (Thu)</td><td>Final project presentations</td><td></td><td></td></tr>
-<tr class="project"><td rowspan="2">16</td><td>12/22 (Tue)</td><td>Final project presentations</td><td></td><td>HW4 demo</td></tr>
+<tr class="exam"><td rowspan="2">15</td><td>12/15 (Tue)</td><td>Final Exam</td><td></td><td></td></tr>
+<tr class="project"><td>12/17 (Thu)</td><td>Final project presentations</td><td></td><td>HW4 due 12/20</td></tr>
+<tr class="project"><td rowspan="2">16</td><td>12/22 (Tue)</td><td>Final project presentations</td><td></td><td>HW3 and HW4 demo 12/23 (Wed)</td></tr>
 <tr class="project"><td>12/24 (Thu)</td><td>Final project presentations</td><td></td><td></td></tr>
 </tbody>
 </table>

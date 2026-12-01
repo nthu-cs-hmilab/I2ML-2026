@@ -178,6 +178,6 @@ If you did not use any AI tools, simply state that in the log. You remain respon
 
 **Demo (50%)**
 
-The HW3 demo will be held on 11/26. Further details, including the exact time, location, and demo format, will be announced later.
+The HW3 demo will be held on 12/23 (Wed), together with the HW4 demo. Further details, including the exact time, location, and demo format, will be announced later.
 
 Feel free to ask questions! For homework-related issues, please post on the eeclass discussion forum, and the TAs will reply promptly.
